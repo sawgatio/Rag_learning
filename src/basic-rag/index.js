@@ -4,11 +4,10 @@ import { load_documents }from "./loadDocument.js";
 import { storeEmbeddings } from "./storeEmbeddings.js";
 
 
+for(const filePath of DOCUMENTS_PATH){
+    await indexDocuments(filePath);
+}
 
-
-// await indexDocuments("src/docs/Dario.txt");
-await indexDocuments("src/docs/Elon.txt");
-await indexDocuments("src/docs/sam.txt");
 
 async function  indexDocuments(filePath) {
 
